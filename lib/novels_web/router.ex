@@ -17,7 +17,8 @@ defmodule NovelsWeb.Router do
   scope "/", NovelsWeb do
     pipe_through :browser
 
-    get "/", PageController, :home
+    live "/", GalleryLive, :index
+    live "/novels/:slug", NovelViewerLive, :show
   end
 
   # Other scopes may use custom stacks.

@@ -1,8 +1,9 @@
-defmodule NovelsWeb.PageControllerTest do
+defmodule NovelsWeb.GalleryLiveTest do
   use NovelsWeb.ConnCase
 
-  test "GET /", %{conn: conn} do
+  test "GET / loads the gallery", %{conn: conn} do
     conn = get(conn, ~p"/")
-    assert html_response(conn, 200) =~ "Peace of mind from prototype to production"
+    assert html_response(conn, 200) =~ "Novel Library"
+    assert html_response(conn, 200) =~ "Explore our collection of interactive visual novels"
   end
 end
